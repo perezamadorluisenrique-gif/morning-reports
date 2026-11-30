@@ -6,18 +6,18 @@ Generado por `.github/workflows/directorio.yml` con `directory/estado.mjs`. Hall
 |---|---|---|---|---|---|
 | [Shared Blocks](https://community.obsidian.md/plugins/shared-blocks) | 0.6.0 | 0.6.0 | Passed | ninguno | nada |
 | [Text Case and Cleanup](https://community.obsidian.md/plugins/text-format) | 0.8.0 | 0.8.0 | Passed | ninguno | nada |
-| [Typography as You Type](https://community.obsidian.md/plugins/typography-as-you-type) | 0.9.0 | 0.9.0 | Passed | ninguno | nada |
-| [Section Numbering](https://community.obsidian.md/plugins/section-numbering) | 0.11.0 | 0.11.0 | Passed | ninguno | nada |
-| [Spreadsheet to Table](https://community.obsidian.md/plugins/spreadsheet-to-table) | 0.5.3 | 0.5.3 | Passed | ninguno | nada |
-| [Hybrid Line Numbers](https://community.obsidian.md/plugins/hybrid-line-numbers) | 0.3.0 | 0.3.0 | Passed | ninguno | nada |
+| [Typography as You Type](https://community.obsidian.md/plugins/typography-as-you-type) | 0.10.0 | 0.9.0 | Passed | ninguno | el directorio sigue en 0.9.0: dashboard → … → Check for new releases |
+| [Section Numbering](https://community.obsidian.md/plugins/section-numbering) | 0.12.0 | 0.12.0 | Passed | ninguno | nada |
+| [Spreadsheet to Table](https://community.obsidian.md/plugins/spreadsheet-to-table) | 0.6.0 | 0.5.3 | Passed | ninguno | el directorio sigue en 0.5.3: dashboard → … → Check for new releases |
+| [Hybrid Line Numbers](https://community.obsidian.md/plugins/hybrid-line-numbers) | 0.4.0 | 0.4.0 | Passed | ninguno | nada |
 | [List Item Callouts](https://community.obsidian.md/plugins/list-item-callouts) | 0.4.1 | 0.4.1 | Passed | ninguno | nada |
 | [Folder Counts](https://community.obsidian.md/plugins/folder-counts) | 0.3.1 | 0.3.1 | Passed | ninguno | nada |
 | [Note Reading Time](https://community.obsidian.md/plugins/note-reading-time) | 0.2.0 | 0.2.0 | Passed | ninguno | nada |
-| [Task Rollover](https://community.obsidian.md/plugins/task-rollover) | 0.2.1 | 0.2.1 | Passed | ninguno | nada |
-| [Zoom Into Section](https://community.obsidian.md/plugins/zoom-into-section) | 0.2.0 | 0.2.0 | Passed | ninguno | nada |
-| [Link Title on Paste](https://community.obsidian.md/plugins/link-title-on-paste) | 0.2.0 | 0.2.0 | Passed | ninguno | nada |
-| [Update Radar](https://community.obsidian.md/plugins/update-radar) | 0.8.0 | 0.7.0 | Passed | ninguno | el directorio sigue en 0.7.0: dashboard → … → Check for new releases |
-| [Dataview to Bases](https://community.obsidian.md/plugins/dataview-to-bases) | 0.3.0 | 0.3.0 | Passed | ninguno | nada |
+| [Task Rollover](https://community.obsidian.md/plugins/task-rollover) | 0.3.0 | 0.3.0 | Passed | ninguno | nada |
+| [Zoom Into Section](https://community.obsidian.md/plugins/zoom-into-section) | 0.3.0 | 0.3.0 | Passed | ninguno | nada |
+| [Link Title on Paste](https://community.obsidian.md/plugins/link-title-on-paste) | 0.3.0 | 0.3.0 | Passed | ninguno | nada |
+| [Update Radar](https://community.obsidian.md/plugins/update-radar) | 0.9.0 | 0.8.0 | Passed | ninguno | el directorio sigue en 0.8.0: dashboard → … → Check for new releases |
+| [Dataview to Bases](https://community.obsidian.md/plugins/dataview-to-bases) | 0.4.0 | 0.4.0 | Passed | ninguno | nada |
 | [Line Editing Commands](https://community.obsidian.md/plugins/line-editing-commands) | 0.2.1 | 0.2.1 | Passed | ninguno | nada |
 | [Note Mover Rules](https://community.obsidian.md/plugins/note-mover-rules) | 0.2.0 | 0.2.0 | Passed | ninguno | nada |
 | [Tab History](https://community.obsidian.md/plugins/tab-history) | 0.3.1 | 0.3.1 | Satisfactory | 1 medium | nada |
@@ -25,12 +25,12 @@ Generado por `.github/workflows/directorio.yml` con `directory/estado.mjs`. Hall
 | [Vim Config](https://community.obsidian.md/plugins/vim-config) | 0.1.1 | 0.1.1 | Passed | ninguno | nada |
 | [Task Archive](https://community.obsidian.md/plugins/task-archive) | 0.1.0 | 0.1.0 | Passed | ninguno | nada |
 | [Revisit Later](https://community.obsidian.md/plugins/revisit-later) | 0.1.0 | 0.1.0 | Passed | ninguno | nada |
-| [Explorer Colors Plus](https://community.obsidian.md/plugins/explorer-colors-plus) | 0.1.2 | 0.1.2 | Passed | ninguno | nada |
+| [Explorer Colors Plus](https://community.obsidian.md/plugins/explorer-colors-plus) | 0.2.0 | 0.1.2 | Passed | ninguno | el directorio sigue en 0.1.2: dashboard → … → Check for new releases |
 | [Book Lookup](https://community.obsidian.md/plugins/book-lookup) | 0.1.0 | 0.1.0 | Passed | ninguno | nada |
-| [Web Search Menu](https://community.obsidian.md/plugins/web-search-menu) | 0.1.1 | 0.1.1 | Passed | ninguno | nada |
+| [Web Search Menu](https://community.obsidian.md/plugins/web-search-menu) | 0.1.2 | 0.1.2 | Passed | ninguno | nada |
 | [Word Lookup](https://community.obsidian.md/plugins/word-lookup) | 0.1.0 | 0.1.0 | Passed | ninguno | nada |
 | [Quick Translate](https://community.obsidian.md/plugins/quick-translate) | 0.1.1 | 0.1.1 | Passed | ninguno | nada |
-| [Dice Rolls](https://community.obsidian.md/plugins/dice-rolls) | 0.2.0 | 0.2.0 | Satisfactory | 1 medium | nada |
+| [Dice Rolls](https://community.obsidian.md/plugins/dice-rolls) | 0.2.1 | 0.2.1 | Satisfactory | 1 medium | nada |
 | [Claude Studio](https://community.obsidian.md/plugins/claude-studio) | 0.1.4 | 0.1.4 | Satisfactory | 3 medium | nada |
 | [Book Studio](https://community.obsidian.md/plugins/book-studio) | 0.3.0 | 0.3.0 | Caution | 20 medium | revisión Caution: medium, Uses `document.createElement` instead of Obsidian's `createEl` helpers |
 | [Inline TOC](https://community.obsidian.md/plugins/inline-toc) | 0.1.0 | 0.1.0 | Passed | ninguno | nada |
@@ -39,6 +39,7 @@ Generado por `.github/workflows/directorio.yml` con `directory/estado.mjs`. Hall
 | [Run Code Blocks](https://community.obsidian.md/plugins/run-code-blocks) | 0.1.0 | 0.1.0 | Satisfactory | 4 medium | nada |
 | [Canvas Finder](https://community.obsidian.md/plugins/canvas-finder) | 0.1.0 | 0.1.0 | Passed | ninguno | nada |
 | [Folder Index Notes](https://community.obsidian.md/plugins/folder-index-notes) | 0.1.0 | 0.1.0 | Satisfactory | 1 medium | nada |
+| [Split by Heading](https://community.obsidian.md/plugins/split-by-heading) | 0.2.0 | 0.2.0 | Passed | ninguno | nada |
 
 ## Hallazgos
 
@@ -46,7 +47,7 @@ Generado por `.github/workflows/directorio.yml` con `directory/estado.mjs`. Hall
 
 - **medium**: This assertion is unnecessary since it does not change the type of the expression.
 
-### Dice Rolls 0.2.0
+### Dice Rolls 0.2.1
 
 - **medium**: Unexpected browser feature "text-decoration" is only partially supported by Obsidian 1.4.5
 
