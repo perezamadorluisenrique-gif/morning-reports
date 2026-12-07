@@ -16,7 +16,7 @@ Generado por `.github/workflows/directorio.yml` con `directory/estado.mjs`. Hall
 | [Task Rollover](https://community.obsidian.md/plugins/task-rollover) | 0.4.0 | 0.4.0 | Passed | ninguno | nada |
 | [Zoom Into Section](https://community.obsidian.md/plugins/zoom-into-section) | 0.3.0 | 0.3.0 | Passed | ninguno | nada |
 | [Link Title on Paste](https://community.obsidian.md/plugins/link-title-on-paste) | 0.3.0 | 0.3.0 | Passed | ninguno | nada |
-| [Update Radar](https://community.obsidian.md/plugins/update-radar) | 0.11.0 | 0.11.0 | Passed | ninguno | nada |
+| [Update Radar](https://community.obsidian.md/plugins/update-radar) | 0.11.1 | 0.11.0 | Passed | ninguno | el directorio sigue en 0.11.0: dashboard → … → Check for new releases |
 | [Dataview to Bases](https://community.obsidian.md/plugins/dataview-to-bases) | 0.4.0 | 0.4.0 | Passed | ninguno | nada |
 | [Line Editing Commands](https://community.obsidian.md/plugins/line-editing-commands) | 0.2.1 | 0.2.1 | Passed | ninguno | nada |
 | [Note Mover Rules](https://community.obsidian.md/plugins/note-mover-rules) | 0.2.0 | 0.2.0 | Passed | ninguno | nada |
@@ -32,7 +32,7 @@ Generado por `.github/workflows/directorio.yml` con `directory/estado.mjs`. Hall
 | [Quick Translate](https://community.obsidian.md/plugins/quick-translate) | 0.1.1 | 0.1.1 | Passed | ninguno | nada |
 | [Dice Rolls](https://community.obsidian.md/plugins/dice-rolls) | 0.2.1 | 0.2.1 | Satisfactory | 1 medium | nada |
 | [Claude Studio](https://community.obsidian.md/plugins/claude-studio) | 0.1.4 | 0.1.4 | Satisfactory | 3 medium | nada |
-| [Book Studio](https://community.obsidian.md/plugins/book-studio) | 0.4.0 | 0.4.0 | Caution | 20 medium | revisión Caution: medium, Uses `document.createElement` instead of Obsidian's `createEl` helpers |
+| [Book Studio](https://community.obsidian.md/plugins/book-studio) | 0.4.1 | 0.4.1 | Satisfactory | 4 medium | nada |
 | [Inline TOC](https://community.obsidian.md/plugins/inline-toc) | 0.1.0 | 0.1.0 | Passed | ninguno | nada |
 | [Emoji Search](https://community.obsidian.md/plugins/emoji-search) | 0.1.0 | 0.1.0 | Satisfactory | 2 medium | nada |
 | [Random Note Filters](https://community.obsidian.md/plugins/random-note-filters) | 0.1.0 | 0.1.0 | Passed | ninguno | nada |
@@ -61,28 +61,12 @@ Generado por `.github/workflows/directorio.yml` con `directory/estado.mjs`. Hall
 - **medium**: **Direct Filesystem Access**: Uses the Node.js `fs` module to access the filesystem outside of the Obsidian vault API. Can read and write any file on the system.
 - **medium**: **Shell Execution**: Executes shell commands via `child_process`. Gives the plugin full control over the system.
 
-### Book Studio 0.4.0
+### Book Studio 0.4.1
 
 - **medium**: Uses `document.createElement` instead of Obsidian's `createEl` helpers
-- **medium**: Unexpected use of 'fetch'. Use the built-in `requestUrl` function instead of `fetch` for network requests in Obsidian.
-- **medium**: Do not import Node.js built-in module "node:path". Node.js APIs are not available on mobile. Use a dynamic import() or require() guarded by Platform.isDesktop instead.
-- **medium**: Do not import Node.js built-in module "node:fs". Node.js APIs are not available on mobile. Use a dynamic import() or require() guarded by Platform.isDesktop instead.
-- **medium**: Do not import Node.js built-in module "node:fs/promises". Node.js APIs are not available on mobile. Use a dynamic import() or require() guarded by Platform.isDesktop instead.
-- **medium**: Do not import Node.js built-in module "node:child_process". Node.js APIs are not available on mobile. Use a dynamic import() or require() guarded by Platform.isDesktop instead.
-- **medium**: Do not import Node.js built-in module "node:os". Node.js APIs are not available on mobile. Use a dynamic import() or require() guarded by Platform.isDesktop instead.
 - **medium**: Unexpected use of 'localStorage'. Prefer `App#saveLocalStorage` / `App#loadLocalStorage` functions to write / read localStorage data that's unique to a vault.
-- **medium**: Avoid :has — it can cause significant performance issues due to broad selector invalidation.
-- **medium**: Do not import Node.js built-in module "node:http". Node.js APIs are not available on mobile. Use a dynamic import() or require() guarded by Platform.isDesktop instead.
-- **medium**: Do not import Node.js built-in module "node:zlib". Node.js APIs are not available on mobile. Use a dynamic import() or require() guarded by Platform.isDesktop instead.
-- **medium**: Use 'window.setTimeout()' instead of 'setTimeout()' for popout window compatibility.
-- **medium**: Use '.instanceOf(HTMLInputElement)' instead of 'instanceof HTMLInputElement' for cross-window safe type checking.
-- **medium**: Use '.instanceOf(HTMLTextAreaElement)' instead of 'instanceof HTMLTextAreaElement' for cross-window safe type checking.
-- **medium**: Use '.instanceOf(HTMLSelectElement)' instead of 'instanceof HTMLSelectElement' for cross-window safe type checking.
-- **medium**: Do not import Node.js built-in module "node:url". Node.js APIs are not available on mobile. Use a dynamic import() or require() guarded by Platform.isDesktop instead.
-- **medium**: Unexpected browser feature "css-clip-path" is only partially supported by Obsidian 1.6.5
-- **medium**: Avoid !important — override styles by increasing selector specificity or using CSS variables instead.
-- **medium**: Unexpected browser feature "text-decoration" is only partially supported by Obsidian 1.6.5
-- **medium**: Unexpected browser feature "extended-system-fonts" is not supported by Obsidian 1.6.5
+- **medium**: Unexpected use of 'fetch'. Use the built-in `requestUrl` function instead of `fetch` for network requests in Obsidian.
+- **medium**: Dependency has a potential vulnerability advisory
 
 ### Emoji Search 0.1.0
 
