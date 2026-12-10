@@ -7,7 +7,7 @@ Generado por `.github/workflows/directorio.yml` con `directory/estado.mjs`. Hall
 | [Shared Blocks](https://community.obsidian.md/plugins/shared-blocks) | 0.6.0 | 0.6.0 | Passed | ninguno | nada |
 | [Text Case and Cleanup](https://community.obsidian.md/plugins/text-format) | 0.8.0 | 0.8.0 | Passed | ninguno | nada |
 | [Typography as You Type](https://community.obsidian.md/plugins/typography-as-you-type) | 0.10.0 | 0.10.0 | Passed | ninguno | nada |
-| [Section Numbering](https://community.obsidian.md/plugins/section-numbering) | 0.13.0 | 0.13.0 | Satisfactory | 1 medium | nada |
+| [Section Numbering](https://community.obsidian.md/plugins/section-numbering) | 0.13.0 | 0.13.0 | Satisfactory | ninguno | nada |
 | [Spreadsheet to Table](https://community.obsidian.md/plugins/spreadsheet-to-table) | 0.6.0 | 0.6.0 | Passed | ninguno | nada |
 | [Hybrid Line Numbers](https://community.obsidian.md/plugins/hybrid-line-numbers) | 0.4.0 | 0.4.0 | Passed | ninguno | nada |
 | [List Item Callouts](https://community.obsidian.md/plugins/list-item-callouts) | 0.4.1 | 0.4.1 | Passed | ninguno | nada |
@@ -20,7 +20,7 @@ Generado por `.github/workflows/directorio.yml` con `directory/estado.mjs`. Hall
 | [Dataview to Bases](https://community.obsidian.md/plugins/dataview-to-bases) | 0.4.0 | 0.4.0 | Passed | ninguno | nada |
 | [Line Editing Commands](https://community.obsidian.md/plugins/line-editing-commands) | 0.2.1 | 0.2.1 | Passed | ninguno | nada |
 | [Note Mover Rules](https://community.obsidian.md/plugins/note-mover-rules) | 0.2.0 | 0.2.0 | Passed | ninguno | nada |
-| [Tab History](https://community.obsidian.md/plugins/tab-history) | 0.3.1 | 0.3.1 | Satisfactory | 1 medium | nada |
+| [Tab History](https://community.obsidian.md/plugins/tab-history) | 0.3.1 | 0.3.1 | Satisfactory | ninguno | nada |
 | [URL Cards](https://community.obsidian.md/plugins/url-cards) | 0.2.0 | 0.2.0 | Passed | ninguno | nada |
 | [Vim Config](https://community.obsidian.md/plugins/vim-config) | 0.1.1 | 0.1.1 | Passed | ninguno | nada |
 | [Task Archive](https://community.obsidian.md/plugins/task-archive) | 0.1.0 | 0.1.0 | Passed | ninguno | nada |
@@ -30,56 +30,13 @@ Generado por `.github/workflows/directorio.yml` con `directory/estado.mjs`. Hall
 | [Web Search Menu](https://community.obsidian.md/plugins/web-search-menu) | 0.1.2 | 0.1.2 | Passed | ninguno | nada |
 | [Word Lookup](https://community.obsidian.md/plugins/word-lookup) | 0.1.0 | 0.1.0 | Passed | ninguno | nada |
 | [Quick Translate](https://community.obsidian.md/plugins/quick-translate) | 0.1.1 | 0.1.1 | Passed | ninguno | nada |
-| [Dice Rolls](https://community.obsidian.md/plugins/dice-rolls) | 0.2.1 | 0.2.1 | Satisfactory | 1 medium | nada |
-| [Claude Studio](https://community.obsidian.md/plugins/claude-studio) | 0.1.4 | 0.1.4 | Satisfactory | 3 medium | nada |
-| [Book Studio](https://community.obsidian.md/plugins/book-studio) | 0.4.1 | 0.4.1 | Satisfactory | 4 medium | nada |
+| [Dice Rolls](https://community.obsidian.md/plugins/dice-rolls) | 0.2.1 | 0.2.1 | Satisfactory | ninguno | nada |
+| [Claude Studio](https://community.obsidian.md/plugins/claude-studio) | 0.1.4 | 0.1.4 | Satisfactory | ninguno | nada |
+| [Book Studio](https://community.obsidian.md/plugins/book-studio) | 0.4.1 | 0.4.1 | Satisfactory | ninguno | nada |
 | [Inline TOC](https://community.obsidian.md/plugins/inline-toc) | 0.1.0 | 0.1.0 | Passed | ninguno | nada |
-| [Emoji Search](https://community.obsidian.md/plugins/emoji-search) | 0.1.0 | 0.1.0 | Satisfactory | 2 medium | nada |
+| [Emoji Search](https://community.obsidian.md/plugins/emoji-search) | 0.1.0 | 0.1.0 | Satisfactory | ninguno | nada |
 | [Random Note Filters](https://community.obsidian.md/plugins/random-note-filters) | 0.1.0 | 0.1.0 | Passed | ninguno | nada |
-| [Run Code Blocks](https://community.obsidian.md/plugins/run-code-blocks) | 0.1.0 | 0.1.0 | Satisfactory | 4 medium | nada |
+| [Run Code Blocks](https://community.obsidian.md/plugins/run-code-blocks) | 0.1.0 | 0.1.0 | Satisfactory | ninguno | nada |
 | [Canvas Finder](https://community.obsidian.md/plugins/canvas-finder) | 0.1.0 | 0.1.0 | Passed | ninguno | nada |
-| [Folder Index Notes](https://community.obsidian.md/plugins/folder-index-notes) | 0.1.0 | 0.1.0 | Satisfactory | 1 medium | nada |
+| [Folder Index Notes](https://community.obsidian.md/plugins/folder-index-notes) | 0.1.0 | 0.1.0 | Satisfactory | ninguno | nada |
 | [Split by Heading](https://community.obsidian.md/plugins/split-by-heading) | 0.2.0 | 0.2.0 | Passed | ninguno | nada |
-
-## Hallazgos
-
-### Section Numbering 0.13.0
-
-- **medium**: Invalid operand for a '+' operation. Operands must each be a number or string, allowing a string + any of: `any`, `boolean`, `null`, `RegExp`, `undefined`. Got `ShownNumber & { path: string; }`.
-
-### Tab History 0.3.1
-
-- **medium**: This assertion is unnecessary since it does not change the type of the expression.
-
-### Dice Rolls 0.2.1
-
-- **medium**: Unexpected browser feature "text-decoration" is only partially supported by Obsidian 1.4.5
-
-### Claude Studio 0.1.4
-
-- **medium**: Plugin reads system identity information (hostname, user info, or environment variables)
-- **medium**: **Direct Filesystem Access**: Uses the Node.js `fs` module to access the filesystem outside of the Obsidian vault API. Can read and write any file on the system.
-- **medium**: **Shell Execution**: Executes shell commands via `child_process`. Gives the plugin full control over the system.
-
-### Book Studio 0.4.1
-
-- **medium**: Uses `document.createElement` instead of Obsidian's `createEl` helpers
-- **medium**: Unexpected use of 'localStorage'. Prefer `App#saveLocalStorage` / `App#loadLocalStorage` functions to write / read localStorage data that's unique to a vault.
-- **medium**: Unexpected use of 'fetch'. Use the built-in `requestUrl` function instead of `fetch` for network requests in Obsidian.
-- **medium**: Dependency has a potential vulnerability advisory
-
-### Emoji Search 0.1.0
-
-- **medium**: This PluginSettingTab does not implement getSettingDefinitions(); its settings will not appear in Obsidian's settings search for users on 1.13.0 or later. Consider adopting the declarative settings API.
-- **medium**: Unexpected browser feature "css-clip-path" is only partially supported by Obsidian 1.7.4
-
-### Run Code Blocks 0.1.0
-
-- **medium**: **Direct Filesystem Access**: Uses the Node.js `fs` module to access the filesystem outside of the Obsidian vault API. Can read and write any file on the system.
-- **medium**: **Shell Execution**: Executes shell commands via `child_process`. Gives the plugin full control over the system.
-- **medium**: This PluginSettingTab does not implement getSettingDefinitions(); its settings will not appear in Obsidian's settings search for users on 1.13.0 or later. Consider adopting the declarative settings API.
-- **medium**: Avoid using 'globalThis'. Use 'window' or 'activeWindow' for popout window compatibility.
-
-### Folder Index Notes 0.1.0
-
-- **medium**: This PluginSettingTab does not implement getSettingDefinitions(); its settings will not appear in Obsidian's settings search for users on 1.13.0 or later. Consider adopting the declarative settings API.
