@@ -31,7 +31,7 @@ Generado por `.github/workflows/directorio.yml` con `directory/estado.mjs`. Hall
 | [Word Lookup](https://community.obsidian.md/plugins/word-lookup) | 0.1.0 | 0.1.0 | Passed | ninguno | nada |
 | [Quick Translate](https://community.obsidian.md/plugins/quick-translate) | 0.1.1 | 0.1.1 | Passed | ninguno | nada |
 | [Dice Rolls](https://community.obsidian.md/plugins/dice-rolls) | 0.2.1 | 0.2.1 | Satisfactory | ninguno | nada |
-| [Claude Studio](https://community.obsidian.md/plugins/claude-studio) | 0.1.4 | 0.1.4 | Satisfactory | ninguno | nada |
+| [Claude Studio](https://community.obsidian.md/plugins/claude-studio) | 0.2.0 | 0.1.4 | Satisfactory | ninguno | el directorio sigue en 0.1.4: dashboard → … → Check for new releases |
 | [Book Studio](https://community.obsidian.md/plugins/book-studio) | 0.4.1 | 0.4.1 | Satisfactory | ninguno | nada |
 | [Inline TOC](https://community.obsidian.md/plugins/inline-toc) | 0.1.0 | 0.1.0 | Passed | ninguno | nada |
 | [Emoji Search](https://community.obsidian.md/plugins/emoji-search) | 0.1.0 | 0.1.0 | Satisfactory | ninguno | nada |
