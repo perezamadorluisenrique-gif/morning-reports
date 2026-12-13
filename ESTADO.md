@@ -16,27 +16,27 @@ Generado por `.github/workflows/directorio.yml` con `directory/estado.mjs`. Hall
 | [Task Rollover](https://community.obsidian.md/plugins/task-rollover) | 0.4.0 | 0.4.0 | Passed | ninguno | nada |
 | [Zoom Into Section](https://community.obsidian.md/plugins/zoom-into-section) | 0.3.0 | 0.3.0 | Passed | ninguno | nada |
 | [Link Title on Paste](https://community.obsidian.md/plugins/link-title-on-paste) | 0.3.0 | 0.3.0 | Passed | ninguno | nada |
-| [Update Radar](https://community.obsidian.md/plugins/update-radar) | 0.12.0 | 0.11.1 | Passed | ninguno | el directorio sigue en 0.11.1: dashboard → … → Check for new releases |
-| [Dataview to Bases](https://community.obsidian.md/plugins/dataview-to-bases) | 0.5.0 | 0.5.0 | Passed | ninguno | nada |
-| [Line Editing Commands](https://community.obsidian.md/plugins/line-editing-commands) | 0.2.1 | 0.2.1 | Passed | ninguno | nada |
-| [Note Mover Rules](https://community.obsidian.md/plugins/note-mover-rules) | 0.2.0 | 0.2.0 | Passed | ninguno | nada |
-| [Tab History](https://community.obsidian.md/plugins/tab-history) | 0.3.1 | 0.3.1 | Satisfactory | ninguno | nada |
-| [URL Cards](https://community.obsidian.md/plugins/url-cards) | 0.2.0 | 0.2.0 | Passed | ninguno | nada |
-| [Vim Config](https://community.obsidian.md/plugins/vim-config) | 0.1.1 | 0.1.1 | Passed | ninguno | nada |
-| [Task Archive](https://community.obsidian.md/plugins/task-archive) | 0.1.0 | 0.1.0 | Passed | ninguno | nada |
-| [Revisit Later](https://community.obsidian.md/plugins/revisit-later) | 0.1.0 | 0.1.0 | Passed | ninguno | nada |
+| [Update Radar](https://community.obsidian.md/plugins/update-radar) | 0.14.0 | 0.12.0 | Passed | ninguno | main dice 0.14.1 y no hay release: fusionar o lanzar Release; el directorio sigue en 0.12.0: dashboard → … → Check for new releases |
+| [Dataview to Bases](https://community.obsidian.md/plugins/dataview-to-bases) | 0.7.0 | 0.6.0 | Passed | ninguno | el directorio sigue en 0.6.0: dashboard → … → Check for new releases |
+| [Line Editing Commands](https://community.obsidian.md/plugins/line-editing-commands) | 0.3.0 | 0.3.0 | Passed | ninguno | nada |
+| [Note Mover Rules](https://community.obsidian.md/plugins/note-mover-rules) | 0.3.0 | 0.3.0 | Passed | ninguno | nada |
+| [Tab History](https://community.obsidian.md/plugins/tab-history) | 0.4.0 | 0.4.0 | Satisfactory | ninguno | nada |
+| [URL Cards](https://community.obsidian.md/plugins/url-cards) | 0.3.0 | 0.3.0 | Passed | ninguno | nada |
+| [Vim Config](https://community.obsidian.md/plugins/vim-config) | 0.2.0 | 0.1.1 | Passed | ninguno | el directorio sigue en 0.1.1: dashboard → … → Check for new releases |
+| [Task Archive](https://community.obsidian.md/plugins/task-archive) | 0.2.0 | 0.1.0 | Passed | ninguno | el directorio sigue en 0.1.0: dashboard → … → Check for new releases |
+| [Revisit Later](https://community.obsidian.md/plugins/revisit-later) | 0.2.0 | 0.1.0 | Passed | ninguno | el directorio sigue en 0.1.0: dashboard → … → Check for new releases |
 | [Explorer Colors Plus](https://community.obsidian.md/plugins/explorer-colors-plus) | 0.2.0 | 0.2.0 | Passed | ninguno | nada |
-| [Book Lookup](https://community.obsidian.md/plugins/book-lookup) | 0.1.0 | 0.1.0 | Passed | ninguno | nada |
-| [Web Search Menu](https://community.obsidian.md/plugins/web-search-menu) | 0.1.2 | 0.1.2 | Passed | ninguno | nada |
-| [Word Lookup](https://community.obsidian.md/plugins/word-lookup) | 0.1.0 | 0.1.0 | Passed | ninguno | nada |
-| [Quick Translate](https://community.obsidian.md/plugins/quick-translate) | 0.1.1 | 0.1.1 | Passed | ninguno | nada |
-| [Dice Rolls](https://community.obsidian.md/plugins/dice-rolls) | 0.2.1 | 0.2.1 | Satisfactory | ninguno | nada |
+| [Book Lookup](https://community.obsidian.md/plugins/book-lookup) | 0.2.0 | 0.2.0 | Passed | ninguno | nada |
+| [Web Search Menu](https://community.obsidian.md/plugins/web-search-menu) | 0.2.0 | 0.2.0 | Passed | ninguno | nada |
+| [Word Lookup](https://community.obsidian.md/plugins/word-lookup) | 0.2.0 | 0.2.0 | Passed | ninguno | nada |
+| [Quick Translate](https://community.obsidian.md/plugins/quick-translate) | 0.2.0 | 0.2.0 | Passed | ninguno | nada |
+| [Dice Rolls](https://community.obsidian.md/plugins/dice-rolls) | 0.3.0 | 0.3.0 | Satisfactory | ninguno | nada |
 | [Claude Studio](https://community.obsidian.md/plugins/claude-studio) | 0.2.0 | 0.2.0 | Satisfactory | ninguno | nada |
 | [Book Studio](https://community.obsidian.md/plugins/book-studio) | 0.5.0 | 0.5.0 | Satisfactory | ninguno | nada |
-| [Inline TOC](https://community.obsidian.md/plugins/inline-toc) | 0.1.0 | 0.1.0 | Passed | ninguno | nada |
-| [Emoji Search](https://community.obsidian.md/plugins/emoji-search) | 0.1.0 | 0.1.0 | Satisfactory | ninguno | nada |
-| [Random Note Filters](https://community.obsidian.md/plugins/random-note-filters) | 0.1.0 | 0.1.0 | Passed | ninguno | nada |
-| [Run Code Blocks](https://community.obsidian.md/plugins/run-code-blocks) | 0.1.0 | 0.1.0 | Satisfactory | ninguno | nada |
-| [Canvas Finder](https://community.obsidian.md/plugins/canvas-finder) | 0.1.0 | 0.1.0 | Passed | ninguno | nada |
-| [Folder Index Notes](https://community.obsidian.md/plugins/folder-index-notes) | 0.1.0 | 0.1.0 | Satisfactory | ninguno | nada |
-| [Split by Heading](https://community.obsidian.md/plugins/split-by-heading) | 0.2.0 | 0.2.0 | Passed | ninguno | nada |
+| [Inline TOC](https://community.obsidian.md/plugins/inline-toc) | 0.2.0 | 0.2.0 | Passed | ninguno | nada |
+| [Emoji Search](https://community.obsidian.md/plugins/emoji-search) | 0.2.0 | 0.2.0 | Satisfactory | ninguno | nada |
+| [Random Note Filters](https://community.obsidian.md/plugins/random-note-filters) | 0.2.0 | 0.1.0 | Passed | ninguno | el directorio sigue en 0.1.0: dashboard → … → Check for new releases |
+| [Run Code Blocks](https://community.obsidian.md/plugins/run-code-blocks) | 0.2.0 | 0.1.0 | Satisfactory | ninguno | el directorio sigue en 0.1.0: dashboard → … → Check for new releases |
+| [Canvas Finder](https://community.obsidian.md/plugins/canvas-finder) | 0.2.0 | 0.1.0 | Passed | ninguno | el directorio sigue en 0.1.0: dashboard → … → Check for new releases |
+| [Folder Index Notes](https://community.obsidian.md/plugins/folder-index-notes) | 0.2.0 | 0.1.0 | Satisfactory | ninguno | el directorio sigue en 0.1.0: dashboard → … → Check for new releases |
+| [Split by Heading](https://community.obsidian.md/plugins/split-by-heading) | 0.3.0 | 0.2.0 | Passed | ninguno | el directorio sigue en 0.2.0: dashboard → … → Check for new releases |
