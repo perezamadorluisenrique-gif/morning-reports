@@ -32,7 +32,7 @@ Generado por `.github/workflows/directorio.yml` con `directory/estado.mjs`. Hall
 | [Quick Translate](https://community.obsidian.md/plugins/quick-translate) | 0.2.0 | 0.2.0 | Passed | ninguno | nada |
 | [Dice Rolls](https://community.obsidian.md/plugins/dice-rolls) | 0.3.0 | 0.3.0 | Satisfactory | ninguno | nada |
 | [Claude Studio](https://community.obsidian.md/plugins/claude-studio) | 0.2.0 | 0.2.0 | Satisfactory | ninguno | nada |
-| [Book Studio](https://community.obsidian.md/plugins/book-studio) | v1 | 0.5.0 | Satisfactory | ninguno | main dice 0.6.0 y no hay release: fusionar o lanzar Release; el directorio sigue en 0.5.0: dashboard → … → Check for new releases |
+| [Book Studio](https://community.obsidian.md/plugins/book-studio) | v1 | 0.6.0 | Satisfactory | ninguno | main dice 0.6.0 y no hay release: fusionar o lanzar Release; el directorio sigue en 0.6.0: dashboard → … → Check for new releases |
 | [Inline TOC](https://community.obsidian.md/plugins/inline-toc) | 0.2.0 | 0.2.0 | Passed | ninguno | nada |
 | [Emoji Search](https://community.obsidian.md/plugins/emoji-search) | 0.2.0 | 0.2.0 | Satisfactory | ninguno | nada |
 | [Random Note Filters](https://community.obsidian.md/plugins/random-note-filters) | 0.2.0 | 0.2.0 | Passed | ninguno | nada |
