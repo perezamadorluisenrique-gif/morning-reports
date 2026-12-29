@@ -18,7 +18,7 @@ Generado por `.github/workflows/directorio.yml` con `directory/estado.mjs`. Hall
 | [Link Title on Paste](https://community.obsidian.md/plugins/link-title-on-paste) | 0.3.0 | 0.3.0 | Passed | ninguno | nada |
 | [Update Radar](https://community.obsidian.md/plugins/update-radar) | 0.18.0 | 0.18.0 | Satisfactory | ninguno | nada |
 | [Dataview to Bases](https://community.obsidian.md/plugins/dataview-to-bases) | 0.7.2 | 0.7.2 | Passed | ninguno | nada |
-| [Line Editing Commands](https://community.obsidian.md/plugins/line-editing-commands) | 0.3.1 | 0.3.1 | Satisfactory | ninguno | nada |
+| [Line Editing Commands](https://community.obsidian.md/plugins/line-editing-commands) | 0.4.0 | 0.3.1 | Satisfactory | ninguno | el directorio sigue en 0.3.1: dashboard → … → Check for new releases |
 | [Note Mover Rules](https://community.obsidian.md/plugins/note-mover-rules) | 0.5.0 | 0.5.0 | Passed | ninguno | nada |
 | [Tab History](https://community.obsidian.md/plugins/tab-history) | 0.4.0 | 0.4.0 | Satisfactory | ninguno | nada |
 | [URL Cards](https://community.obsidian.md/plugins/url-cards) | 0.3.0 | 0.3.0 | Passed | ninguno | nada |
@@ -32,7 +32,7 @@ Generado por `.github/workflows/directorio.yml` con `directory/estado.mjs`. Hall
 | [Quick Translate](https://community.obsidian.md/plugins/quick-translate) | 0.2.0 | 0.2.0 | Passed | ninguno | nada |
 | [Dice Rolls](https://community.obsidian.md/plugins/dice-rolls) | 0.3.0 | 0.3.0 | Satisfactory | ninguno | nada |
 | [Claude Studio](https://community.obsidian.md/plugins/claude-studio) | 0.2.0 | 0.2.0 | Satisfactory | ninguno | nada |
-| [Book Studio](https://community.obsidian.md/plugins/book-studio) | 0.10.0 | 0.9.0 | Caution | ninguno | el directorio sigue en 0.9.0: dashboard → … → Check for new releases; revisión Caution |
+| [Book Studio](https://community.obsidian.md/plugins/book-studio) | 0.13.0 | 0.12.1 | Caution | ninguno | el directorio sigue en 0.12.1: dashboard → … → Check for new releases; revisión Caution |
 | [Inline TOC](https://community.obsidian.md/plugins/inline-toc) | 0.2.0 | 0.2.0 | Passed | ninguno | nada |
 | [Emoji Search](https://community.obsidian.md/plugins/emoji-search) | 0.2.0 | 0.2.0 | Satisfactory | ninguno | nada |
 | [Random Note Filters](https://community.obsidian.md/plugins/random-note-filters) | 0.2.1 | 0.2.1 | Passed | ninguno | nada |
